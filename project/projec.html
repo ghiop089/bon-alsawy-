@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بن الصاوي - قهوة تظبط الدماغ</title>
+
+    <!-- ========== CSS المدمج ========== -->
+    <style>
+        :root {
+            --primary-color: #3E2723;
+            --secondary-color: #795548;
+            --accent-color: #D7CCC8;
+            --text-color: #212121;
+            --bg-color: #F5F5F5;
+            --white: #ffffff;
+            --whatsapp-green: #25D366;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        header .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: var(--white);
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: var(--accent-color);
+        }
+
+        /* ======= HERO ======= */
+        .hero {
+            padding: 4rem 0;
+            background: linear-gradient(to bottom, #fff, #eee);
+        }
+
+        .hero .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 2rem;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .hero-text h2 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            color: var(--secondary-color);
+        }
+
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: var(--white);
+            padding: 10px 25px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 450px;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        /* ======= PRODUCTS ======= */
+        .products {
+            padding: 4rem 0;
+            background: var(--white);
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 3rem;
+        }
+
+        .products-grid {
+            width: 90%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 2rem;
+        }
+
+        .product-card {
+            background: var(--bg-color);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            color: var(--secondary-color);
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        /* ======= ABOUT ======= */
+        .about {
+            padding: 4rem 0;
+            background: var(--accent-color);
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 700px;
+            margin: auto;
+            font-size: 1.1rem;
+        }
+
+        /* ======= CONTACT ======= */
+        .contact {
+            padding: 4rem 0;
+            text-align: center;
+        }
+
+        footer {
+            background: var(--primary-color);
+            color: var(--white);
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media (max-width: 768px) {
+            nav {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            header .container {
+                flex-direction: column;
+                gap: 10px;
+            }
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- ======= HEADER ======= -->
+    <header>
+        <div class="container">
+            <h1>بن الصاوي ☕</h1>
+            <nav>
+                <a href="#home">الرئيسية</a>
+                <a href="#products">منتجاتنا</a>
+                <a href="#offers">عروض</a>
+                <a href="#reviews">آراء العملاء</a>
+                <a href="#about">عننا</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ======= HERO ======= -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-text">
+                <h2>يا مسا الجمال والروقان!</h2>
+                <p>بن الصاوي.. أحلى قهوة تظبط دماغك وتفتح نفسك على يوم جميل ☕</p>
+                <a href="#products" class="btn-primary">اشتري دلوقتي</a>
+            </div>
+            <div class="hero-image">
+                <img src="OIP.jfif" alt="قهوة">
+            </div>
+        </div>
+    </section>
+
+    <!-- ======= OFFERS ======= -->
+    <section id="offers" class="products">
+        <h2 class="section-title">عروض الأسبوع 🔥</h2>
+        <ul style="text-align:center; list-style:none; font-size:1.2rem;">
+            <li>خصم 10% على أول طلب ليك!</li>
+            <li>اشتري 2 كيلو وخد نص كيلو هدية.</li>
+            <li>عرض خاص للمقاهي بأسعار جملة.</li>
+        </ul>
+    </section>
+
+    <!-- ======= PRODUCTS ======= -->
+    <section id="products" class="products">
+        <h2 class="section-title">منتجاتنا</h2>
+
+        <div class="products-grid">
+
+            <div class="product-card">
+                <img src="img_1.jfif" alt="" >
+                <h3>بن تركي أصلي</h3>
+                <p class="price">200 جنيه</p>
+                <p>درجات تحميص مختلفة على حسب مزاجك.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="img_2.jfif" alt="">
+                <h3>اسبريسو فاخر</h3>
+                <p class="price">350 جنيه</p>
+                <p>طعمه قوي وهيصحّيك من أول رشفة!</p>
+            </div>
+
+            <div class="product-card">
+                <img src="mag_3.jfif" alt="">
+                <h3>قهوة فرنساوي</h3>
+                <p class="price">250 جنيه</p>
+                <p>خفيفة وناعمة ومناسبة للمزاج الهادي.</p>
+            </div>
+
+            <div class="product-card">
+                <img src="img_4.jfif" alt="">
+                <h3>كبسولات قهوة</h3>
+                <p class="price">300 جنيه</p>
+                <p>كبسولات عالية الجودة ومتوافقة مع أغلب الماكينات.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======= REVIEWS ======= -->
+    <section id="reviews" class="products">
+        <h2 class="section-title">آراء العملاء ⭐</h2>
+        <p style="text-align:center;">"ريحة وطعم يخليك في مود عالي!" — أحمد</p>
+        <p style="text-align:center;">"الاسبريسو عندكم جامد جدًا!" — سارة</p>
+        <p style="text-align:center;">"المنتج طازة ووصل بسرعة" — محمود</p>
+    </section>
+
+    <!-- ======= ABOUT ======= -->
+    <section id="about" class="about">
+        <h2 class="section-title">عن بن الصاوي</h2>
+        <p>
+            بنحب القهوة وبنعملها بحب ومزاج.  
+            بننقي أحسن حبوب البن وبنحمصها بعناية عشان توصلك طازة وريحة تكيف.
+        </p>
+        <p>بدأنا من 2010 ودلوقتي بنخدم آلاف العملاء يومياً.</p>
+    </section>
+
+    <!-- ======= CONTACT ======= -->
+    <section id="contact" class="contact">
+        <h2 class="section-title">تواصل معانا</h2>
+        <p>للطلبات أو الاستفسارات:</p>
+        <a href="https://wa.me/201026794767" class="btn-primary">واتساب: 01026794767</a>
+
+        <h3 style="margin-top:20px;">الدفع:</h3>
+        <p>فودافون كاش / انستا باي</p>
+        <strong>01026794767</strong>
+
+        <h3 style="margin-top:20px;">العنوان:</h3>
+        <p>📍 القاهرة - شبرا الخيمة</p>
+    </section>
+
+    <!-- ======= FOOTER ======= -->
+    <footer>
+        <p>© 2025 جميع الحقوق محفوظة لـ بن الصاوي</p>
+    </footer>
+
+</body>
+</html>
